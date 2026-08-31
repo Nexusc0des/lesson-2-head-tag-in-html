@@ -1,0 +1,9 @@
+/*this an html selector*/
+html {
+    font-size: 22px;
+}
+/*this is a body selector*/
+body {
+    background-color: #333;
+    color: whitesmoke;
+}
